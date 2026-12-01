@@ -18,7 +18,7 @@ The PCB is designed so it (hopefully) fits all ST models incl. the Mega ST.
 3. 3.5mm audio plug mono (female)
 4. 13pin DIN - ST monitor connector (male)
 5. 4P2T slide switch - 12pin 2 position, 2mm 
-6. 3x resistor 75Ohm 
+6. 3x resistor 33 Ohm 
     1. depending on ST model and monitor, the best value can be somewhere between 0 and 100 Ohms
     2. optional: variable resistor
 7. 3D printed spacer for monitor plug (optional)
@@ -51,5 +51,5 @@ Make sure to keep the pins on this side as short as possible, especially if you 
 
 <img src="/pictures/case2.jpg" width="250"/>
 
-<sub>without and with hole to access variable resistors:</sub><br/>
+
 <img src="/pictures/case3.jpg" width="400"/>
